@@ -1,4 +1,4 @@
-# Totle Test – Topics Catalogue API
+# [Totle Test – Topics Catalogue API](https://github.com/calebjubal/totle-api-test)
 
 A small Node.js/Express service that simulates the Totle `/api/catalogue` endpoint. It exposes a searchable `/api/topics` endpoint backed by a local JSON dataset and documents the API with Swagger UI.
 
@@ -77,3 +77,4 @@ Example response (truncated):
 ## Development Notes
 - Swagger UI is served at `/api-docs` using the spec in `swagger/swagger.json`.
 - Topics are loaded synchronously from `data/topics.json` on each request via `loadTopics()`.
+
